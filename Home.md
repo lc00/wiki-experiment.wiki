@@ -1,3 +1,2 @@
-Welcome to Kyle Coberly's knowledge wiki!
+This is knowledge wiki experiment!
 
-I keep my notes on various things here.
